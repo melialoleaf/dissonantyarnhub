@@ -30,16 +30,33 @@ void midpoint_value() {
     (void)mid;
 }
 
+void leading_zeros() {
+    unsigned int n = 0b000101u;
+    int zeros = 0;
+    while ((n & 1u) == 0u) { zeros += 1; n >>= 1; }
+    (void)zeros;
+}
+
+void bit_flip() {
+    unsigned int n = 0b1100u;
+    unsigned int flipped = n ^ 0b1111u;
+    (void)flipped;
+}
+
 extern "C" int silver_grove();
-extern "C" void lunar_fjord();
-extern "C" void amber_boulder();
+extern "C" void gentle_thorn();
+extern "C" void placid_cove();
+extern "C" void bright_bridge();
 
 int main() {
     shift_left();
     xor_checksum();
     vector_reverse();
     midpoint_value();
-    lunar_fjord();
-    amber_boulder();
+    leading_zeros();
+    bit_flip();
+    gentle_thorn();
+    placid_cove();
+    bright_bridge();
     return silver_grove();
 }
