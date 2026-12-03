@@ -43,10 +43,22 @@ void bit_flip() {
     (void)flipped;
 }
 
+void double_value() {
+    int x = 21;
+    int doubled = x * 2;
+    (void)doubled;
+}
+
+void sum_squares() {
+    int acc = 0;
+    for (int i = -5; i <= 5; ++i) acc += i * i;
+    (void)acc;
+}
+
 extern "C" int silver_grove();
-extern "C" void gentle_thorn();
-extern "C" void placid_cove();
-extern "C" void bright_bridge();
+extern "C" void lucid_quartz();
+extern "C" void swift_bridge();
+extern "C" void sable_signal();
 
 int main() {
     shift_left();
@@ -55,8 +67,10 @@ int main() {
     midpoint_value();
     leading_zeros();
     bit_flip();
-    gentle_thorn();
-    placid_cove();
-    bright_bridge();
+    double_value();
+    sum_squares();
+    lucid_quartz();
+    swift_bridge();
+    sable_signal();
     return silver_grove();
 }
